@@ -127,6 +127,7 @@ Views/                  Vistas Razor, agrupadas por controlador
 wwwroot/                CSS, JavaScript, imágenes y librerías locales
 tests/G3AspNet.Tests/   Pruebas xUnit
 docs/                   Documentación
+scripts/                Utilidades del repositorio (publicación del wiki)
 .github/workflows/      Integración continua
 Dockerfile              Imagen del contenedor
 ```

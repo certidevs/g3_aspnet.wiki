@@ -120,6 +120,15 @@ Si cambias el comportamiento visible, actualiza el documento que corresponda:
 | Paquetes | [Dependencias](Dependencias) |
 | Configuración, ejecución o estructura | [README](Home) |
 
+## Wiki
+
+El [wiki del proyecto](https://github.com/certidevs/g3_aspnet/wiki) se genera a partir de estos documentos.
+El workflow [`sync-wiki.yml`](https://github.com/certidevs/g3_aspnet/blob/main/.github/workflows/sync-wiki.yml) lo actualiza en cada cambio de `README.md`, `CONTRIBUTING.md` o `docs/` que llegue a `main`.
+
+- No edites el wiki a mano: los cambios se sobrescriben. Edita el archivo del repositorio.
+- Para publicar un documento nuevo, añádelo al diccionario `PAGES` de [`scripts/build-wiki.py`](https://github.com/certidevs/g3_aspnet/blob/main/scripts/build-wiki.py).
+- Un documento eliminado del repositorio no se borra del wiki. Bórralo allí a mano.
+
 ---
 
 Esta página se genera desde [`CONTRIBUTING.md`](https://github.com/certidevs/g3_aspnet/blob/main/CONTRIBUTING.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.
