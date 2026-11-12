@@ -84,7 +84,3 @@ dotnet test
 - **Mensual:** `dotnet list package --vulnerable` y `--outdated`.
 - **Por cada parche de seguridad de .NET:** actualizar de inmediato.
 - **Cada versión mayor de .NET:** revisar el `global.json` y todos los `TargetFramework`. 
-
----
-
-Esta página se genera desde [`docs/DEPENDENCIAS.md`](https://github.com/certidevs/g3_aspnet/blob/main/docs/DEPENDENCIAS.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

@@ -118,7 +118,3 @@ Los valores están en [Modelo de datos](Modelo-de-datos#valores-de-los-enums).
   `MinStock` se guarda, pero la aplicación no avisa cuando el stock llega al mínimo.
 - <!-- TODO: el detalle de reparación no tiene aún formulario «Añadir pieza» (TODO en `Views/Repairs/Details.cshtml`). -->
   Las piezas se añaden desde el módulo **Piezas usadas**.
-
----
-
-Esta página se genera desde [`docs/guia-funcional.md`](https://github.com/certidevs/g3_aspnet/blob/main/docs/guia-funcional.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

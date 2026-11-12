@@ -99,7 +99,3 @@ Abre <http://localhost:5107>. También puedes seleccionar el perfil `http` en VS
 ## Visual Studio 2026 para Windows
 
 Como alternativa a VS Code, instala la carga de trabajo **ASP.NET and web development** en Visual Studio Installer, abre `G3AspNet.sln`, selecciona el perfil `http` y pulsa `F5`. Se usa la misma solución y configuración del proyecto.
-
----
-
-Esta página se genera desde [`docs/IDE-SETUP.md`](https://github.com/certidevs/g3_aspnet/blob/main/docs/IDE-SETUP.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

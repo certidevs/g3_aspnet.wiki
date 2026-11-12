@@ -128,7 +128,3 @@ El workflow [`sync-wiki.yml`](https://github.com/certidevs/g3_aspnet/blob/main/.
 - No edites el wiki a mano: los cambios se sobrescriben. Edita el archivo del repositorio.
 - Para publicar un documento nuevo, añádelo al diccionario `PAGES` de [`scripts/build-wiki.py`](https://github.com/certidevs/g3_aspnet/blob/main/scripts/build-wiki.py).
 - Un documento eliminado del repositorio no se borra del wiki. Bórralo allí a mano.
-
----
-
-Esta página se genera desde [`CONTRIBUTING.md`](https://github.com/certidevs/g3_aspnet/blob/main/CONTRIBUTING.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

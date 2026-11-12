@@ -217,7 +217,3 @@ El descuento de stock lo hace la lógica de la aplicación en `Repair.AddPart` y
 ```text
 Coste = (LaborHours × HourlyRate) + Σ(Quantity × UnitPrice)
 ```
-
----
-
-Esta página se genera desde [`docs/diagrama-er.md`](https://github.com/certidevs/g3_aspnet/blob/main/docs/diagrama-er.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

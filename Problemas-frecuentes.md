@@ -90,7 +90,3 @@ Reduce la cantidad o aumenta el stock del recambio desde **Taller → Recambios*
 
 La referencia del recambio y la matrícula del vehículo son únicas.
 Usa otra, o edita el registro existente.
-
----
-
-Esta página se genera desde [`docs/problemas-frecuentes.md`](https://github.com/certidevs/g3_aspnet/blob/main/docs/problemas-frecuentes.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

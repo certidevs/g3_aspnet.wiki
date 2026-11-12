@@ -89,7 +89,3 @@ Las define [`Data/DbInitializer.cs`](https://github.com/certidevs/g3_aspnet/blob
 1. Cierra sesión y usa **Crear cuenta**. El único rol disponible es `User`.
 2. Edita el perfil y sube un avatar.
 3. Cambia entre tema claro y oscuro con el botón de la barra.
-
----
-
-Esta página se genera desde [`docs/demo.md`](https://github.com/certidevs/g3_aspnet/blob/main/docs/demo.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.

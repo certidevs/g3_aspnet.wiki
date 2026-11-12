@@ -159,7 +159,3 @@ Con aportaciones de [Alan Sastre](https://github.com/alansastre) y [M. del Olmo]
 
 <!-- TODO: el repositorio no declara licencia. Añadir un archivo `LICENSE` y citarlo aquí. -->
 Sin licencia declarada.
-
----
-
-Esta página se genera desde [`README.md`](https://github.com/certidevs/g3_aspnet/blob/main/README.md). Los cambios hechos aquí se sobrescriben: edita el archivo del repositorio.
