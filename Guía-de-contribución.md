@@ -114,6 +114,7 @@ Si cambias el comportamiento visible, actualiza el documento que corresponda:
 
 | Cambio | Documento |
 |---|---|
+| Mensaje para empresas, guion o diapositivas | [Presentación externa](Presentación-externa), [guion](Guion-presentación-Adecco), [outline](Diapositivas-presentación), [Marp](Diapositivas-(Marp)) |
 | Permisos o reglas de negocio | [Guía funcional](Guía-funcional) |
 | Entidades, campos o enums | [Modelo de datos](Modelo-de-datos) |
 | Cuentas o datos de ejemplo | [Demostración](Demostración) |

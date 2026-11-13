@@ -8,5 +8,9 @@
 - [Guía de contribución](Guía-de-contribución)
 - [Guía de IDE](Guía-de-IDE)
 - [Dependencias](Dependencias)
+- [Presentación externa](Presentación-externa)
+- [Guion presentación Adecco](Guion-presentación-Adecco)
+- [Diapositivas presentación](Diapositivas-presentación)
+- [Diapositivas (Marp)](Diapositivas-(Marp))
 
 [Repositorio](https://github.com/certidevs/g3_aspnet)

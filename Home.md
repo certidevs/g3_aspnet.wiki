@@ -134,8 +134,11 @@ Dockerfile              Imagen del contenedor
 
 ## Documentación
 
+Material para **presentaciones con empresas y consultores** (p. ej. Fundación Adecco): [dossier del proyecto](Presentación-externa) (guion de 45 minutos, outline de diapositivas y deck Marp enlazados desde allí).
+
 | Documento | Contenido |
 |---|---|
+| [Presentación externa](Presentación-externa) | Dossier ejecutivo, empleabilidad, roadmap y FAQ. |
 | [Guía funcional](Guía-funcional) | Perfiles, permisos y reglas de negocio. |
 | [Modelo de datos](Modelo-de-datos) | Diagrama ER, relaciones, entidades y enums. |
 | [Demostración](Demostración) | Cuentas de ejemplo y guion. |
