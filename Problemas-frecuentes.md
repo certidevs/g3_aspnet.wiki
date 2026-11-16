@@ -2,6 +2,8 @@
 
 Errores habituales al ejecutar o usar la aplicación, con su causa y su solución.
 
+Documentos relacionados: [Primeros pasos](Primeros-pasos) · [Configuración](Configuración) · [Autenticación y roles](Autenticación-y-roles).
+
 ## Ejecución
 
 ### El puerto 5107 está ocupado

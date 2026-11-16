@@ -118,6 +118,9 @@ Si cambias el comportamiento visible, actualiza el documento que corresponda:
 | Permisos o reglas de negocio | [Guía funcional](Guía-funcional) |
 | Entidades, campos o enums | [Modelo de datos](Modelo-de-datos) |
 | Cuentas o datos de ejemplo | [Demostración](Demostración) |
+| Arquitectura, controladores o vistas | [Arquitectura](Arquitectura), [Controladores y vistas](Controladores-y-vistas) |
+| Configuración, base de datos o despliegue | [Configuración](Configuración), [Base de datos y migraciones](Base-de-datos-y-migraciones), [Despliegue](Despliegue) |
+| Ejecución, pruebas o integración continua | [Primeros pasos](Primeros-pasos), [Testing y CI](Testing-y-CI) |
 | Paquetes | [Dependencias](Dependencias) |
 | Configuración, ejecución o estructura | [README](Home) |
 

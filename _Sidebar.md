@@ -1,6 +1,14 @@
 **TALLER .NET**
 
 - [Inicio](Home)
+- [Primeros pasos](Primeros-pasos)
+- [Arquitectura](Arquitectura)
+- [Base de datos y migraciones](Base-de-datos-y-migraciones)
+- [Autenticación y roles](Autenticación-y-roles)
+- [Controladores y vistas](Controladores-y-vistas)
+- [Configuración](Configuración)
+- [Testing y CI](Testing-y-CI)
+- [Despliegue](Despliegue)
 - [Guía funcional](Guía-funcional)
 - [Modelo de datos](Modelo-de-datos)
 - [Demostración](Demostración)
