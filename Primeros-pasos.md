@@ -32,4 +32,6 @@ dotnet build G3AspNet.sln
 dotnet test G3AspNet.sln
 ```
 
+Las cuentas para iniciar sesión están en [Demostración](Demostración).
+
 Para ejecutar el contenedor, sigue [Despliegue](Despliegue). Para revisar las claves de configuración disponibles, consulta [Configuración](Configuración).
