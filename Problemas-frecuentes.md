@@ -45,7 +45,7 @@ En `Development` es el comportamiento previsto: `Database:RecreateOnStartup` est
 
 ### Errores de base de datos tras actualizar la aplicación
 
-Si el modelo ha cambiado, una base conservada tiene el esquema antiguo. No hay migraciones; consulta [Base de datos](Base-de-datos-y-migraciones#migraciones).
+Si el modelo ha cambiado, una base conservada tiene el esquema antiguo, porque la aplicación no aplica migraciones al arrancar; consulta [Base de datos](Base-de-datos-y-migraciones#migraciones). Si falta la columna `DeliveredAt`, puedes [añadirla a mano](Base-de-datos-y-migraciones#añadir-deliveredat-a-una-base-sqlite-existente).
 
 ### No debo generar migraciones
 
