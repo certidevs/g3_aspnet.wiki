@@ -12,7 +12,7 @@ Documentos relacionados: [Configuración](Configuración) · [Testing y CI](Test
 
 ## Descargar y ejecutar
 
-Desde una terminal:
+**Antes de ejecutar:** el perfil `http` usa los ajustes de desarrollo, que eliminan y recrean la base configurada. Comprueba que apunta a una base local de demostración. Desde una terminal:
 
 ```bash
 git clone https://github.com/certidevs/g3_aspnet.git
@@ -23,7 +23,7 @@ dotnet run --project G3AspNet.csproj --launch-profile http
 
 El perfil `http` inicia la aplicación en <http://localhost:5107> con el entorno `Development`. También existe un perfil `https`; si el certificado local no es de confianza, consulta [Problemas frecuentes](Problemas-frecuentes).
 
-Al iniciar, la aplicación crea la carpeta de datos y ejecuta `DbInitializer`. **En `Development`, que es el entorno de este perfil, la base de datos se elimina y se crea de nuevo en cada arranque.** Consulta [Base de datos](Base-de-datos-y-migraciones).
+Comprueba que <http://localhost:5107/health/ready> devuelve `Healthy`. Esta sonda comprueba la conexión a la base. Para entender su ciclo de vida, consulta [Base de datos](Base-de-datos-y-migraciones).
 
 ## Compilar y probar
 
