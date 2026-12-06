@@ -8,7 +8,7 @@ Sesión orientada a **Fundación Adecco**, empresas y consultores. Material comp
 - [ ] Datos de ejemplo cargados (automático en `Development`; con Docker hay que activarlo, ver [despliegue](Despliegue#demo-en-local)).
 - [ ] Navegador en **tema claro** (mejor en proyector).
 - [ ] Diapositivas exportadas desde [Marp](Diapositivas-(Marp)) o pestaña del outline abierta.
-- [ ] Cuentas locales de ejemplo: tabla en [demo.md](Demostración) (no compartir como material impreso en producción).
+- [ ] Cuentas locales de ejemplo: tabla en [demo.md](Demostración) (no compartir como material impreso en producción). **No abrir «Seguridad 2FA»** en una cuenta abierta en otra ventana durante el directo (invalida la otra sesión).
 - [ ] Plan B: capturas o [diagrama ER](Modelo-de-datos) / [PNG](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/modelo_entidad_relacion.png) si falla la red local.
 - [ ] Segundo portátil o vídeo grabado de la demo (opcional).
 
@@ -61,7 +61,7 @@ Seguir [demo.md](Demostración). Orden optimizado para audiencia mixta:
 #### A. Administración (≈4 min) — demo.md §1
 
 1. Inicia sesión con la cuenta local `admin` preparada antes de la sesión.
-2. **Administración de usuarios**: buscar `user`, cambiar rol a `Customer`.
+2. **Administración de usuarios**: buscar `user`, cambiar rol de **Usuario** a **Cliente**.
 3. Intentar borrar la propia cuenta → mensaje de protección.
 
 #### B. Vista cliente (≈5 min) — demo.md §2
