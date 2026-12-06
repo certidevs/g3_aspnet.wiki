@@ -8,6 +8,7 @@
 - [Controladores y vistas](Controladores-y-vistas)
 - [Configuración](Configuración)
 - [Testing y CI](Testing-y-CI)
+- [Guía de producción](Guía-de-producción)
 - [Despliegue](Despliegue)
 - [Guía funcional](Guía-funcional)
 - [Modelo de datos](Modelo-de-datos)
