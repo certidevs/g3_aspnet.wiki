@@ -77,7 +77,7 @@ Abre <http://localhost:8080> y comprueba que <http://localhost:8080/health/ready
 
 ## Despliegue en Google Cloud Platform (Cloud Run + Cloud SQL + Cloud Storage)
 
-![Arquitectura de TALLER .NET en producción: el navegador entra por HTTPS a Cloud Run, que usa Cloud SQL PostgreSQL, Cloud Storage y Secret Manager; GitHub publica las versiones con Cloud Build y Artifact Registry. Todo está en la región de Madrid de Google Cloud](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/arquitectura-gcp-taller.jpg)
+![Arquitectura de TALLER .NET en producción: el navegador entra por HTTPS a Cloud Run, que usa Cloud SQL PostgreSQL, Cloud Storage y Secret Manager; GitHub publica las versiones con Cloud Build y Artifact Registry. Todo está en la región de Madrid de Google Cloud](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/arquitectura-gcp-taller.jpg?raw=true)
 
 > Para una explicación general orientada a presentación y equipo sin jerga técnica, consulta la [Guía de funcionamiento en producción](Guía-de-producción).
 

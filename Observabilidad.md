@@ -71,7 +71,7 @@ Las altas de los datos demo también cuentan, porque pasan por el mismo `SaveCha
 
 | Trazas | Métricas | Logs |
 |---|---|---|
-| ![Traza de una factura](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/observabilidad-traza-factura.png) | ![Métricas del taller](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/observabilidad-metricas.png) | ![Logs estructurados](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/observabilidad-logs.png) |
+| ![Traza de una factura](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/observabilidad-traza-factura.png?raw=true) | ![Métricas del taller](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/observabilidad-metricas.png?raw=true) | ![Logs estructurados](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/observabilidad-logs.png?raw=true) |
 
 El panel no tiene contraseña y sus puertos solo escuchan en `127.0.0.1`: es para tu equipo, no lo expongas a la red.
 

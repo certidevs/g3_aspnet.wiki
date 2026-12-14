@@ -4,7 +4,7 @@ Esta guía explica en lenguaje claro y **sin tecnicismos** cómo funciona **TALL
 
 Documentos relacionados: [Despliegue técnico](Despliegue) · [Configuración](Configuración) · [Demostración](Demostración).
 
-![Arquitectura de TALLER .NET en producción: el navegador entra por HTTPS a Cloud Run, que usa Cloud SQL PostgreSQL, Cloud Storage y Secret Manager; GitHub publica las versiones con Cloud Build y Artifact Registry. Todo está en la región de Madrid de Google Cloud](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/arquitectura-gcp-taller.jpg)
+![Arquitectura de TALLER .NET en producción: el navegador entra por HTTPS a Cloud Run, que usa Cloud SQL PostgreSQL, Cloud Storage y Secret Manager; GitHub publica las versiones con Cloud Build y Artifact Registry. Todo está en la región de Madrid de Google Cloud](https://github.com/certidevs/g3_aspnet/blob/main/docs/img/arquitectura-gcp-taller.jpg?raw=true)
 
 ---
 
