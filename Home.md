@@ -6,7 +6,11 @@ Aplicación web del Grupo 3 para gestionar un taller mecánico. El personal regi
 
 ## Ejecutar en local
 
-Necesitas Git y el SDK de .NET 10 compatible con [global.json](https://github.com/certidevs/g3_aspnet/blob/main/global.json). El perfil local usa SQLite. **Con los ajustes de desarrollo, cada arranque elimina y recrea la base configurada.** Usa una base dedicada a la demo.
+Necesitas Git y el kit de desarrollo (SDK) de .NET 10 que admite [`global.json`](https://github.com/certidevs/g3_aspnet/blob/main/global.json). El perfil local usa SQLite.
+
+**Con los ajustes de desarrollo, cada arranque elimina y recrea la base configurada.** Usa una base dedicada a la demo.
+
+Abre una terminal en la carpeta donde quieras descargar el proyecto y ejecuta:
 
 ```bash
 git clone https://github.com/certidevs/g3_aspnet.git
@@ -15,7 +19,7 @@ dotnet restore G3AspNet.sln
 dotnet run --project G3AspNet.csproj --launch-profile http
 ```
 
-Abre <http://localhost:5107>. En el [recorrido de demostración](Demostración), el mecánico crea una reparación y añade una pieza. El taller ve el descuento de stock y el cliente consulta el coste desde su propia cuenta.
+Abre <http://localhost:5107>. Si ves la portada del taller, la aplicación funciona. En el [recorrido de demostración](Demostración), el mecánico crea una reparación y añade una pieza. El taller ve el descuento de stock y el cliente consulta el coste desde su propia cuenta.
 
 ## Compilar y probar
 
@@ -26,16 +30,19 @@ dotnet build G3AspNet.sln -c Release --no-restore
 dotnet test G3AspNet.sln -c Release --no-build
 ```
 
+Las pruebas han pasado si el resumen final indica `Con error: 0` (en inglés, `Failed: 0`) y el comando termina sin errores.
+
 ## Documentación
 
 | Quiero… | Por dónde empezar |
 |---|---|
 | Ejecutar por primera vez | [Primeros pasos](Primeros-pasos), [configuración](Configuración) y [problemas frecuentes](Problemas-frecuentes) |
-| Usar el taller | [Guía funcional](Guía-funcional), [permisos por rol](Autenticación-y-roles) y [pruebas manuales](https://github.com/certidevs/g3_aspnet/blob/main/docs/guia-pruebas-web.md) |
-| Presentar el proyecto | [Demo en directo](Demostración) y [material de presentación](Presentación-externa) |
-| Desarrollar | [Arquitectura MVC](Arquitectura), [controladores y vistas](Controladores-y-vistas), [modelo de datos](Modelo-de-datos) y [reparaciones](https://github.com/certidevs/g3_aspnet/blob/main/docs/documentacion-tecnica-reparaciones.md) |
-| Desplegar | [Guía clara de producción](Guía-de-producción), [Docker y Google Cloud](Despliegue), [persistencia y migraciones](Base-de-datos-y-migraciones) y [observabilidad](https://github.com/certidevs/g3_aspnet/blob/main/docs/observabilidad.md) |
-| Contribuir | [Flujo de trabajo](Guía-de-contribución), [IDE](Guía-de-IDE), [dependencias](Dependencias) y [pruebas y CI](Testing-y-CI) |
+| Usar el taller | [Guías por rol](Guías-por-rol), [guía funcional](Guía-funcional), [permisos por rol](Autenticación-y-roles) y [pruebas manuales](Pruebas-manuales) |
+| Presentar el proyecto | [Demo en directo](Demostración), [guion de 9 diapositivas](Guion-de-9-diapositivas) y [material de presentación](Presentación-externa) |
+| Desarrollar | [Arquitectura MVC](Arquitectura), [controladores y vistas](Controladores-y-vistas), [modelo de datos](Modelo-de-datos), [reparaciones](https://github.com/certidevs/g3_aspnet/blob/main/docs/documentacion-tecnica-reparaciones.md) y [sistema de diseño](https://github.com/certidevs/g3_aspnet/blob/main/DESIGN.md) |
+| Desplegar | [Guía de producción sin tecnicismos](Guía-de-producción), [Docker y Google Cloud](Despliegue), [persistencia y migraciones](Base-de-datos-y-migraciones) y [observabilidad](Observabilidad) |
+| Contribuir | [Flujo de trabajo](Guía-de-contribución), [IDE](Guía-de-IDE), [dependencias](Dependencias) y [pruebas e integración continua](Pruebas-e-integración-continua) |
+| Consultar el historial | [Planificación](Planificación), [informe de Identity del 16 de noviembre](Informe-de-Identity-(histórico)) y [pulido visual](https://github.com/certidevs/g3_aspnet/blob/main/docs/uiux.md) |
 
 ASP.NET Core MVC sirve las vistas Razor. Identity gestiona las cuentas y EF Core accede a SQLite o PostgreSQL según la configuración. Las cuentas de ejemplo están destinadas a una instalación local aislada.
 
@@ -43,13 +50,13 @@ ASP.NET Core MVC sirve las vistas Razor. Identity gestiona las cuentas y EF Core
 
 Grupo 3:
 
-- [Iván López](https://github.com/irilopa)
-- [Rafa-Gamero](https://github.com/Rafa-Gamero)
-- [ricardohsm1996](https://github.com/ricardohsm1996)
-- [rubogar](https://github.com/rubogar)
+- Iván López ([irilopa](https://github.com/irilopa))
+- Rafa Gamero ([Rafa-Gamero](https://github.com/Rafa-Gamero))
+- Ricardo Horcajo ([ricardohsm1996](https://github.com/ricardohsm1996))
+- Rubén García ([rubogar](https://github.com/rubogar))
 
-Con aportaciones de [Alan Sastre](https://github.com/alansastre) y [M. del Olmo](https://github.com/mariadelolmo-cdevs).
+Con aportaciones de los mentores Alan Sastre ([alansastre](https://github.com/alansastre)) y María del Olmo ([mariadelolmo-cdevs](https://github.com/mariadelolmo-cdevs)).
 
 ## Licencia
 
-El repositorio carece de un archivo de licencia general. Las licencias de los componentes de terceros se conservan con sus recursos.
+El repositorio no tiene un archivo de licencia general. Las licencias de los componentes de terceros se conservan con sus recursos.
